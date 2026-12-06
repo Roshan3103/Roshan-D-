@@ -6,16 +6,15 @@ A responsive, static portfolio site made with HTML, CSS, and JavaScript. No buil
 
 Open `index.html` in a browser. For a local development server, run `npx serve .` from this folder.
 
-## Personalize before publishing
+## Optional follow-up edits
 
-- Check whether you want your email address and phone number shown publicly in the Contact section.
 - Replace the certificate folder link if you prefer a different public link.
 - Add a live demo or repository URL for the Jewellery Billing and Gold Pledging project when available.
 - Add a LinkedIn profile URL if you want it included.
-- The supplied resume PDF is linked from the hero and navigation and is stored at `assets/Roshan-D-Resume.pdf`.
+- The resume PDF is linked from the hero and navigation and is stored at `assets/Roshan-D-Resume.pdf`.
 
-## Publish with GitHub Pages
+## Published site
 
-Push these files to a GitHub repository, then open **Settings → Pages** and select the `main` branch and `/ (root)` as the source. GitHub Pages will publish `index.html` from the repository root.
+Visit https://roshan3103.github.io/Roshan-D-/ . GitHub Pages publishes the site from the root of the `main` branch.
 
-Before publishing, review every link and piece of contact information because a GitHub Pages site is public.
+The site is public, including the email and mobile number shown on the page and the downloadable resume.
